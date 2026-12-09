@@ -30,6 +30,13 @@ Or install it directly:
 go install github.com/dlukt/upgrade-go@latest
 ```
 
+To make the locally built binary available to all users, install it into
+`/usr/local/bin` (optional):
+
+```sh
+sudo install -m 0755 ./upgrade-go /usr/local/bin/upgrade-go
+```
+
 ## Usage
 
 Check whether an update is available without changing anything:
